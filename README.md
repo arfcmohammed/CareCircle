@@ -28,18 +28,3 @@ Works **100% as a static HTML/CSS/JS app** (via `localStorage` for GitHub Pages 
 4. Your live demo link will be ready at `https://<your-username>.github.io/<repo-name>/`.
 
 You can also double-click `index.html` directly in your browser without running any server.
-
-## Optional: Run with Python + SQLite Locally
-
-```powershell
-cd C:\Users\acyff\.gemini\antigravity\scratch\medicine-reminder-parents
-python server.py
-```
-
-Then open **http://127.0.0.1:8080**.
-
-## Running Tests
-
-```powershell
-python -m unittest discover -s tests -v
-```
