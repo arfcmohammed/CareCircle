@@ -20,11 +20,4 @@ Works **100% as a static HTML/CSS/JS app** (via `localStorage` for GitHub Pages 
 - **7-Day Adherence Chart**: Visual daily completion bars for the past week.
 - **Medication Manager**: Add, edit, pause/resume, or delete medications, multiple daily times, meal timing, and pill inventory.
 - **Time-of-Day Preview**: Built-in clock selector (`Live Time`, `Morning`, `Afternoon`, `Evening`) + `Reset Demo Data` button so you can test every state anytime.
-
-## Live Demo Without a Server (GitHub Pages / Direct HTML)
-1. Upload the repository files (`index.html`, `styles.css`, `app.js`, etc.) to GitHub.
-2. In your GitHub repo go to **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**, choose **`main`** and **`/ (root)`**, then click **Save**.
-4. Your live demo link will be ready at `https://<your-username>.github.io/<repo-name>/`.
-
 You can also double-click `index.html` directly in your browser without running any server.
